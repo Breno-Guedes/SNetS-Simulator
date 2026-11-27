@@ -1,0 +1,305 @@
+Metrics,LoadPoint,Modulation,Bandwidth, ,rep0
+Percentage of cicuits per modulation,0,QPSK,all, ,NaN
+Percentage of cicuits per modulation,0,8QAM,all, ,NaN
+Percentage of cicuits per modulation,0,16QAM,all, ,NaN
+Percentage of cicuits per modulation,0,32QAM,all, ,NaN
+Percentage of cicuits per modulation,0,64QAM,all, ,NaN
+Percentage of cicuits per modulation,1,QPSK,all, ,NaN
+Percentage of cicuits per modulation,1,8QAM,all, ,NaN
+Percentage of cicuits per modulation,1,16QAM,all, ,NaN
+Percentage of cicuits per modulation,1,32QAM,all, ,NaN
+Percentage of cicuits per modulation,1,64QAM,all, ,NaN
+Percentage of cicuits per modulation,2,QPSK,all, ,NaN
+Percentage of cicuits per modulation,2,8QAM,all, ,NaN
+Percentage of cicuits per modulation,2,16QAM,all, ,NaN
+Percentage of cicuits per modulation,2,32QAM,all, ,NaN
+Percentage of cicuits per modulation,2,64QAM,all, ,NaN
+Percentage of cicuits per modulation,3,QPSK,all, ,NaN
+Percentage of cicuits per modulation,3,8QAM,all, ,NaN
+Percentage of cicuits per modulation,3,16QAM,all, ,NaN
+Percentage of cicuits per modulation,3,32QAM,all, ,NaN
+Percentage of cicuits per modulation,3,64QAM,all, ,NaN
+Percentage of cicuits per modulation,4,QPSK,all, ,NaN
+Percentage of cicuits per modulation,4,8QAM,all, ,NaN
+Percentage of cicuits per modulation,4,16QAM,all, ,NaN
+Percentage of cicuits per modulation,4,32QAM,all, ,NaN
+Percentage of cicuits per modulation,4,64QAM,all, ,NaN
+Percentage of cicuits per modulation,5,QPSK,all, ,NaN
+Percentage of cicuits per modulation,5,8QAM,all, ,NaN
+Percentage of cicuits per modulation,5,16QAM,all, ,NaN
+Percentage of cicuits per modulation,5,32QAM,all, ,NaN
+Percentage of cicuits per modulation,5,64QAM,all, ,NaN
+Percentage of cicuits per modulation,6,QPSK,all, ,NaN
+Percentage of cicuits per modulation,6,8QAM,all, ,NaN
+Percentage of cicuits per modulation,6,16QAM,all, ,NaN
+Percentage of cicuits per modulation,6,32QAM,all, ,NaN
+Percentage of cicuits per modulation,6,64QAM,all, ,NaN
+Percentage of cicuits per modulation,7,QPSK,all, ,NaN
+Percentage of cicuits per modulation,7,8QAM,all, ,NaN
+Percentage of cicuits per modulation,7,16QAM,all, ,NaN
+Percentage of cicuits per modulation,7,32QAM,all, ,NaN
+Percentage of cicuits per modulation,7,64QAM,all, ,NaN
+Percentage of cicuits per modulation,8,QPSK,all, ,NaN
+Percentage of cicuits per modulation,8,8QAM,all, ,NaN
+Percentage of cicuits per modulation,8,16QAM,all, ,NaN
+Percentage of cicuits per modulation,8,32QAM,all, ,NaN
+Percentage of cicuits per modulation,8,64QAM,all, ,NaN
+Percentage of cicuits per modulation,9,QPSK,all, ,NaN
+Percentage of cicuits per modulation,9,8QAM,all, ,NaN
+Percentage of cicuits per modulation,9,16QAM,all, ,NaN
+Percentage of cicuits per modulation,9,32QAM,all, ,NaN
+Percentage of cicuits per modulation,9,64QAM,all, ,NaN
+
+
+Percentage of cicuits per modulation and bandwidth,0,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,0,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,1,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,2,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,3,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,4,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,5,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,6,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,7,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,8,64QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,QPSK,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,QPSK,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,QPSK,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,QPSK,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,QPSK,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,8QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,8QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,8QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,8QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,8QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,16QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,16QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,16QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,16QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,16QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,32QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,32QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,32QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,32QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,32QAM,500.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,64QAM,100.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,64QAM,200.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,64QAM,400.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,64QAM,300.0, ,NaN
+Percentage of cicuits per modulation and bandwidth,9,64QAM,500.0, ,NaN
+
+

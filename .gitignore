@@ -1,0 +1,27 @@
+# Maven e arquivos compilados
+**/target/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.github/
+
+# Logs gerados
+*.log
+**/logOcupacao.txt
+
+# Chaves e credenciais
+**/private-key-firebase.json
+
+/SNetS-space-division-multiplexed/simulations/validation/
+
+# Bases de dados grandes geradas/usadas pelo simulador
+/SNetS-space-division-multiplexed/bin/baseMLJurandir5.csv
+/SNetS-space-division-multiplexed/bin/baseMLJurandir6.csv
+/SNetS-space-division-multiplexed/bin/baseMLJurandirmulticlasse2.csv
+/SNetS-space-division-multiplexed/bin/sbrc25binario.csv
+/SNetS-space-division-multiplexed/bin/sbrc25multiclasse.csv

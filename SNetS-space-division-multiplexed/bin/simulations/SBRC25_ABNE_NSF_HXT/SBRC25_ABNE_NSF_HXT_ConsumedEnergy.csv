@@ -1,0 +1,85 @@
+Metrics,LoadPoint, ,rep0
+Total consumed energy (Joule),0, ,1.675834015082476E11
+Total consumed energy (Joule),1, ,1.559477428317375E11
+Total consumed energy (Joule),2, ,1.4421844986662967E11
+Total consumed energy (Joule),3, ,1.386216322921974E11
+Total consumed energy (Joule),4, ,1.462620632674573E11
+Total consumed energy (Joule),5, ,1.2734749413123915E11
+Total consumed energy (Joule),6, ,1.270826779487458E11
+Total consumed energy (Joule),7, ,1.1997925257165721E11
+Total consumed energy (Joule),8, ,1.2277207991426581E11
+Total consumed energy (Joule),9, ,1.1181637202471196E11
+
+
+Average power consumption (Watt),0, ,1462640.0000000054
+Average power consumption (Watt),1, ,1462639.999999996
+Average power consumption (Watt),2, ,1462640.0000000019
+Average power consumption (Watt),3, ,1462640.000000004
+Average power consumption (Watt),4, ,1462640.0000000007
+Average power consumption (Watt),5, ,1462639.9999999884
+Average power consumption (Watt),6, ,1462640.0000000081
+Average power consumption (Watt),7, ,1462640.0000000005
+Average power consumption (Watt),8, ,1462639.9999999914
+Average power consumption (Watt),9, ,1462640.000000011
+
+
+Energy efficiency (bits/Joule),0, ,0.0
+Energy efficiency (bits/Joule),1, ,0.0
+Energy efficiency (bits/Joule),2, ,0.0
+Energy efficiency (bits/Joule),3, ,0.0
+Energy efficiency (bits/Joule),4, ,0.0
+Energy efficiency (bits/Joule),5, ,0.0
+Energy efficiency (bits/Joule),6, ,0.0
+Energy efficiency (bits/Joule),7, ,0.0
+Energy efficiency (bits/Joule),8, ,0.0
+Energy efficiency (bits/Joule),9, ,0.0
+
+
+Total data transmitted (bits),0, ,0.0
+Total data transmitted (bits),1, ,0.0
+Total data transmitted (bits),2, ,0.0
+Total data transmitted (bits),3, ,0.0
+Total data transmitted (bits),4, ,0.0
+Total data transmitted (bits),5, ,0.0
+Total data transmitted (bits),6, ,0.0
+Total data transmitted (bits),7, ,0.0
+Total data transmitted (bits),8, ,0.0
+Total data transmitted (bits),9, ,0.0
+
+
+Total energy consumption by transponders (Joule),0, ,0.0
+Total energy consumption by transponders (Joule),1, ,0.0
+Total energy consumption by transponders (Joule),2, ,0.0
+Total energy consumption by transponders (Joule),3, ,0.0
+Total energy consumption by transponders (Joule),4, ,0.0
+Total energy consumption by transponders (Joule),5, ,0.0
+Total energy consumption by transponders (Joule),6, ,0.0
+Total energy consumption by transponders (Joule),7, ,0.0
+Total energy consumption by transponders (Joule),8, ,0.0
+Total energy consumption by transponders (Joule),9, ,0.0
+
+
+Total energy consumption by OXCs (Joule),0, ,1.6107548622788675E11
+Total energy consumption by OXCs (Joule),1, ,1.4989168543358078E11
+Total energy consumption by OXCs (Joule),2, ,1.3861788653428162E11
+Total energy consumption by OXCs (Joule),3, ,1.3323841515455731E11
+Total energy consumption by OXCs (Joule),4, ,1.4058213847831528E11
+Total energy consumption by OXCs (Joule),5, ,1.2240209562808643E11
+Total energy consumption by OXCs (Joule),6, ,1.2214756328793341E11
+Total energy consumption by OXCs (Joule),7, ,1.153199915463402E11
+Total energy consumption by OXCs (Joule),8, ,1.1800436254079803E11
+Total energy consumption by OXCs (Joule),9, ,1.0747410739978587E11
+
+
+Total energy consumption by Amplifiers (Joule),0, ,6.5079152803618555E9
+Total energy consumption by Amplifiers (Joule),1, ,6.05605739815863E9
+Total energy consumption by Amplifiers (Joule),2, ,5.600563332347375E9
+Total energy consumption by Amplifiers (Joule),3, ,5.383217137639329E9
+Total energy consumption by Amplifiers (Joule),4, ,5.679924789142554E9
+Total energy consumption by Amplifiers (Joule),5, ,4.94539850315488E9
+Total energy consumption by Amplifiers (Joule),6, ,4.935114660811109E9
+Total energy consumption by Amplifiers (Joule),7, ,4.659261025317337E9
+Total energy consumption by Amplifiers (Joule),8, ,4.767717373468745E9
+Total energy consumption by Amplifiers (Joule),9, ,4.342264624927215E9
+
+
