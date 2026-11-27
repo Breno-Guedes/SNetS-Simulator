@@ -131,7 +131,7 @@ Cost239 e NSFNet usam a mesma configuração de campanha e as mesmas políticas;
 |---|---:|---:|
 | Solicitações por ponto de carga | 100.000 | 100.000 |
 | Pontos de carga | 10 | 10 |
-| Réplicas por ponto | 5 | 5 |
+| Réplicas por ponto | 10 | 10 |
 | Threads | 5 | 5 |
 | Nós | 11 | 14 |
 | Enlaces direcionados | 52 | 44 |
@@ -205,15 +205,13 @@ simulations/
 ├── GBUN/
 │   ├── cost239/
 │   └── nsfnet/
-├── Fixed_Guard_Band/
-│   ├── cost239_bg1/
-│   ├── cost239_bg2/
-│   ├── nsfnet_bg1/
-│   └── nsfnet_bg2/
-└── validation/
-    └── REGE/
-        ├── README.md
-        └── campaigns/
+└── Fixed_Guard_Band/
+    ├── cost239_bg0/
+    ├── cost239_bg1/
+    ├── cost239_bg2/
+    ├── nsfnet_bg0/
+    ├── nsfnet_bg1/
+    └── nsfnet_bg2/
 ```
 
 Os CSVs oficiais do REGE permanecem nas pastas `simulations/REGE/cost239` e `simulations/REGE/nsfnet`.
