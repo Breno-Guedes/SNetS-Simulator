@@ -52,4 +52,4 @@ Where `IPSM` is the location (IP) of the Simulation Server Master. In this way t
  Where `IPSM` is the location (IP) of the Simulation Server Master and `DIR` is the path to directory holding simulation config files.
 ## REGE
 
-As implementações REGE e GBUN, os quatro cenários adaptativos, as configurações de banda fixa e os limiares estão documentados em [docs/REGE/README.md](docs/REGE/README.md).
+As implementações REGE e GBUN, os quatro cenários adaptativos, as configurações de banda fixa e os limiares estão documentados em [docs/REGE/README.md](SNetS-space-division-multiplexed/docs/REGE/README.md).

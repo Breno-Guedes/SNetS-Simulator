@@ -185,6 +185,6 @@ Para rodar uma campanha isolada de validaÃ§Ã£o, passe o caminho da respectiv
 java -jar target\snets-1.0-SNAPSHOT-jar-with-dependencies.jar simulations\validation\REGE\campaigns\threshold_guided_feasible_congestion_fragmentation\cost239
 ```
 
-Uma execuÃ§Ã£o oficial grava/sobrescreve os CSVs de resultado na pasta da topologia usada; preserve ou copie uma execuÃ§Ã£o anterior antes de reutilizar o mesmo destino se precisar manter o histÃ³rico.
+Uma execução oficial grava/sobrescreve os CSVs de resultado na pasta da topologia usada; preserve ou copie uma execuÃ§Ã£o anterior antes de reutilizar o mesmo destino se precisar manter o histÃ³rico.
 
 
